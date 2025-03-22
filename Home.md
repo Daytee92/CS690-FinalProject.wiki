@@ -1,4 +1,4 @@
-Scenario: A Day in the Life of Anika
+# Scenario: A Day in the Life of Anika
 
 Morning
 
@@ -37,4 +37,5 @@ To help Anika with better time and task management, we will create a solution th
 
 UC1: Prioritizing her tasks
 Anika needs to prioritize her tasks based on urgency and importance and allocate dedicated time slots to each task throughout the day. The solution should help her identify which tasks to tackle first and prevent overdue tasks.
+
 * 
