@@ -38,4 +38,4 @@ To help Anika with better time and task management, we will create a solution th
 UC1: Prioritizing her tasks
 Anika needs to prioritize her tasks based on urgency and importance and allocate dedicated time slots to each task throughout the day. The solution should help her identify which tasks to tackle first and prevent overdue tasks.
 
-* [FR1: Anika can schedule her tasks and assign them a priority] (https://github.com/Daytee92/CS690-FinalProject/issues/1#issue-2940700746)
+* [FR1: Anika can schedule her tasks and assign them a priority](https://github.com/Daytee92/CS690-FinalProject/issues/1#issue-2940700746)
