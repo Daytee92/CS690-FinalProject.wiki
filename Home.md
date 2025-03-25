@@ -47,5 +47,15 @@ Anika needs to prioritize her tasks based on urgency and importance and allocate
 ### UC2: Setting deadlines and reminders
 Anika can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
 
-Due dates https://github.com/Daytee92/CS690-FinalProject/issues/6
-reminder sending https://github.com/Daytee92/CS690-FinalProject/issues/7
+* [FR1: Due dates](https://github.com/Daytee92/CS690-FinalProject/issues/6)
+* [FR2: Reminder sending](https://github.com/Daytee92/CS690-FinalProject/issues/7)
+* [FR3: Flagging overdue tasks](https://github.com/Daytee92/CS690-FinalProject/issues/8)
+* [NFR1: Notifications](https://github.com/Daytee92/CS690-FinalProject/issues/9)
+
+### UC3: Splitting her day into time blocks
+
+Anika schedules dedicated time blocks for tasks. She can schedule her day into individual time blocks depending on how busy she will be each day
+* [FR!: Create time blocks](https://github.com/Daytee92/CS690-FinalProject/issues/10)
+* [FR2: Ssuggesting time slots and focus time](https://github.com/Daytee92/CS690-FinalProject/issues/11)
+* [FR3: Notifications sending](https://github.com/Daytee92/CS690-FinalProject/issues/12)
+* [NFR1: User friendly](https://github.com/Daytee92/CS690-FinalProject/issues/13)
