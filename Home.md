@@ -35,7 +35,17 @@ To help Anika with better time and task management, we will create a solution th
 
 ## Use Cases
 
-UC1: Prioritizing her tasks
+### UC1: Prioritizing and categorizing tasks
 Anika needs to prioritize her tasks based on urgency and importance and allocate dedicated time slots to each task throughout the day. The solution should help her identify which tasks to tackle first and prevent overdue tasks.
 
-* [FR1: Anika can schedule her tasks and assign them a priority](https://github.com/Daytee92/CS690-FinalProject/issues/1#issue-2940700746)
+* [FR1: Creating and editing tasks](https://github.com/Daytee92/CS690-FinalProject/issues/1)
+* [FR2: Prioritizing tasks based on urgency](https://github.com/Daytee92/CS690-FinalProject/issues/2)
+* [FR3: Categorize tasks based on type](https://github.com/Daytee92/CS690-FinalProject/issues/3)
+* [NFR1: User interface](https://github.com/Daytee92/CS690-FinalProject/issues/4)
+* [NFR2: Color coding](https://github.com/Daytee92/CS690-FinalProject/issues/5)
+
+### UC2: Setting deadlines and reminders
+Anika can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
+
+Due dates https://github.com/Daytee92/CS690-FinalProject/issues/6
+reminder sending https://github.com/Daytee92/CS690-FinalProject/issues/7
