@@ -31,20 +31,23 @@ As Anika reviews her day, she feels frustrated by the lack of progress on her bi
 
 ## Business requirement
 
-To help Anika with better time and task management, we will create a solution that must help her prioritize, schedule, and track her tasks in an effective and manageable way. It must also help her to focus on high-priority work, meet deadlines, and overall improve her productivity. 
+To help Anika with better time and task management, we will create a solution that helps her prioritize, schedule, and track her tasks in an effective and manageable way. It should also help her focus on high-priority work, meet deadlines, and improve her productivity by measuring task completion, tracking time spent on tasks, and analyzing her progress to optimize efficiency.
 
 ## Use Cases
 
-### UC1: Prioritizing and categorizing tasks
-Anika needs to prioritize her tasks based on urgency and importance and allocate dedicated time slots to each task throughout the day. The solution should help her identify which tasks to tackle first and prevent overdue tasks.
+### UC1: Creating and prioritizing tasks
+Actor: Anika (User)
+Anika wants to create tasks in the system with details such as title, priority, due date, and category to organize her workload.
 
 * [FR1: Creating and editing tasks](https://github.com/Daytee92/CS690-FinalProject/issues/1)
 * [FR2: Prioritizing tasks based on urgency](https://github.com/Daytee92/CS690-FinalProject/issues/2)
-* [FR3: Categorize tasks based on type](https://github.com/Daytee92/CS690-FinalProject/issues/3)
+* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
+* [FR4: Categorize tasks based on type](https://github.com/Daytee92/CS690-FinalProject/issues/3)
 * [NFR1: User interface](https://github.com/Daytee92/CS690-FinalProject/issues/4)
 * [NFR2: Color coding](https://github.com/Daytee92/CS690-FinalProject/issues/5)
 
 ### UC2: Setting deadlines and reminders
+Actor: Anika (User)
 Anika can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
 
 * [FR1: Due dates](https://github.com/Daytee92/CS690-FinalProject/issues/6)
@@ -52,10 +55,15 @@ Anika can set due dates for tasks, and the system sends reminders for tasks that
 * [FR3: Flagging overdue tasks](https://github.com/Daytee92/CS690-FinalProject/issues/8)
 * [NFR: Notifications](https://github.com/Daytee92/CS690-FinalProject/issues/9)
 
-### UC3: Splitting her day into time blocks
+### UC3: Tracking time spent on tasks to measure productivity
+Use Case:
 
-Anika schedules dedicated time blocks for tasks. She can schedule her day into individual time blocks depending on how busy she will be each day
-* [FR1: Create time blocks](https://github.com/Daytee92/CS690-FinalProject/issues/10)
-* [FR2: Ssuggesting time slots and focus time](https://github.com/Daytee92/CS690-FinalProject/issues/11)
-* [FR3: Notifications sending](https://github.com/Daytee92/CS690-FinalProject/issues/12)
-* [NFR: User friendly](https://github.com/Daytee92/CS690-FinalProject/issues/13)
+Anika wants to track the time spent on each task to evaluate her productivity and adjust her schedule accordingly.
+
+Functional Requirements:
+
+* [FR1: Tracking task duration](https://github.com/Daytee92/CS690-FinalProject/issues/10)
+* [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
+
+### Constraints
+* Use dotnet version 8 and produce a console project as the user interface.
