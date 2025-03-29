@@ -36,7 +36,9 @@ To help Anika with better time and task management, we will create a solution th
 ## Use Cases
 
 ### UC1: Creating and prioritizing tasks
+
 Actor: Anika (User)
+
 Anika wants to create tasks in the system with details such as title, priority, due date, and category to organize her workload.
 
 * [FR1: Creating and editing tasks](https://github.com/Daytee92/CS690-FinalProject/issues/1)
@@ -47,7 +49,9 @@ Anika wants to create tasks in the system with details such as title, priority, 
 * [NFR2: Color coding](https://github.com/Daytee92/CS690-FinalProject/issues/5)
 
 ### UC2: Setting deadlines and reminders
+
 Actor: Anika (User)
+
 Anika can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
 
 * [FR1: Due dates](https://github.com/Daytee92/CS690-FinalProject/issues/6)
@@ -56,11 +60,10 @@ Anika can set due dates for tasks, and the system sends reminders for tasks that
 * [NFR: Notifications](https://github.com/Daytee92/CS690-FinalProject/issues/9)
 
 ### UC3: Tracking time spent on tasks to measure productivity
-Use Case:
+
+Actor: Anika (User)
 
 Anika wants to track the time spent on each task to evaluate her productivity and adjust her schedule accordingly.
-
-Functional Requirements:
 
 * [FR1: Tracking task duration](https://github.com/Daytee92/CS690-FinalProject/issues/10)
 * [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
