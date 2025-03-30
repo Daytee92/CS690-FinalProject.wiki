@@ -1,6 +1,6 @@
 ## Home page
 
-   Time Management System
+### This is the first page the user sees
 
 Welcome, User!
 
@@ -38,7 +38,7 @@ Task Created Successfully!
 
 Return to Main Menu? (Y/N):
 
-Productivity Report 
+## Productivity Report Screen
 
 Total Tasks:
 Completed Tasks:
@@ -48,7 +48,6 @@ Time Tracked:
 ## Edit Task Screen
 
 Select Task to Edit 
-
 
 Enter New Task Name (or press Enter to keep current):
 >
