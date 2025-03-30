@@ -41,8 +41,11 @@ Return to Main Menu? (Y/N):
 ## Productivity Report Screen
 
 Total Tasks:
+
 Completed Tasks:
+
 Overdue Tasks:
+
 Time Tracked:
 
 ## Edit Task Screen
