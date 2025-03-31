@@ -12,7 +12,9 @@ Please choose an option:
 
 Enter your choice (1-4):
 
-## Display Tasks Screen
+## Expanding on each option 
+
+### Display Tasks Screen
 
 Options
 1. Edit Task
@@ -22,7 +24,7 @@ Options
 
 Enter your choice (1-4):
 
-## Create Task Screen
+### Create Task Screen
 
 Enter Task Name: 
 
@@ -38,7 +40,7 @@ Task Created Successfully!
 
 Return to Main Menu? (Y/N):
 
-## Productivity Report Screen
+### Productivity Report Screen
 
 Total Tasks:
 
@@ -48,7 +50,7 @@ Overdue Tasks:
 
 Time Tracked:
 
-## Edit Task Screen
+### Edit Task Screen
 
 Select Task to Edit 
 
@@ -68,7 +70,7 @@ Task Updated Successfully!
 
 Return to Main Menu? (Y/N):
 
-## Start Task Screen
+### Start Task Screen
 
 Select a Task to Start Timer:
 
