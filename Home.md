@@ -37,22 +37,21 @@ To help Anika with better time and task management, we will create a solution th
 
 ### UC1: Creating and prioritizing tasks
 
-Actor: Anika (User)
+Actor: User
 
-Anika wants to create tasks in the system with details such as title, priority, due date, and category to organize her workload.
+User wants to create tasks in the system with details such as title, priority, due date, and category to organize her workload.
 
 * [FR1: Creating and editing tasks](https://github.com/Daytee92/CS690-FinalProject/issues/1)
 * [FR2: Prioritizing tasks based on urgency](https://github.com/Daytee92/CS690-FinalProject/issues/2)
-* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
 * [FR4: Categorize tasks based on type](https://github.com/Daytee92/CS690-FinalProject/issues/3)
 * [NFR1: User interface](https://github.com/Daytee92/CS690-FinalProject/issues/4)
 * [NFR2: Color coding](https://github.com/Daytee92/CS690-FinalProject/issues/5)
 
 ### UC2: Setting deadlines and reminders
 
-Actor: Anika (User)
+Actor: User
 
-Anika can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
+User can set due dates for tasks, and the system sends reminders for tasks that are nearing their due dates. Tasks that become overdue are clearly highlighted
 
 * [FR1: Due dates](https://github.com/Daytee92/CS690-FinalProject/issues/6)
 * [FR2: Reminder sending](https://github.com/Daytee92/CS690-FinalProject/issues/7)
@@ -61,12 +60,21 @@ Anika can set due dates for tasks, and the system sends reminders for tasks that
 
 ### UC3: Tracking time spent on tasks to measure productivity
 
-Actor: Anika (User)
+Actor: User
 
-Anika wants to track the time spent on each task to evaluate her productivity and adjust her schedule accordingly.
+User can track the time spent on each task to evaluate productivity and adjust schedule accordingly.
 
 * [FR1: Tracking task duration](https://github.com/Daytee92/CS690-FinalProject/issues/10)
 * [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
+
+### UC4: Display and interact with tasks
+
+Actor: User
+
+User can view tasks to interact with existing tasks. 
+
+* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
+* [FR2: Manually complete tasks]()
 
 ### Constraints
 * Use dotnet version 8 and produce a console project as the user interface.
