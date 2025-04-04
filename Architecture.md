@@ -1,5 +1,5 @@
 
-![Untitled-2025-03-29-1257 excalidraw-2](https://github.com/user-attachments/assets/f92ba69e-c18d-45b0-802d-fb6fb7d6f26c)
+![Untitled-2025-03-29-1257 excalidraw-3](https://github.com/user-attachments/assets/8a433b9f-a626-4874-889b-e590391e314d)
 
 
 This architecture allows the user to interact with Console Application (UI). This layer will handle interactions between the user and the system. as well as user inputs like adding tasks, viewing tasks, setting reminders, etc., and display information such as task lists, time tracking, and productivity reports.
