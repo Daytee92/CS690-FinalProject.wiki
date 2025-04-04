@@ -75,8 +75,7 @@ Actor: User
 
 User can view reports on time spent on tasks to evaluate productivity and adjust schedule accordingly.
 
-* [FR1: Displaying time reports](https://github.com/Daytee92/CS690-FinalProject/issues/16)
-* [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
+* [FR1: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
 
 ### Constraints
 * Use dotnet version 8 and produce a console project as the user interface.
