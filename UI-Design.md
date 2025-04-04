@@ -40,6 +40,8 @@ Task Created Successfully!
 
 Return to Main Menu? (Y/N):
 
+If N: Return to Create Task Screen
+
 ### Productivity Report Screen
 
 Total Tasks:
@@ -49,6 +51,10 @@ Completed Tasks:
 Overdue Tasks:
 
 Time Tracked:
+
+Return to Main Menu? (Y/N):
+
+If N: Return to Productivity Report Screen
 
 ### Edit Task Screen
 
@@ -70,6 +76,8 @@ Task Updated Successfully!
 
 Return to Main Menu? (Y/N):
 
+If N: Return to Edit Task Screen
+
 ### Start Task Screen
 
 Select a Task to Start Timer:
@@ -86,6 +94,10 @@ Timer Stopped
 
 Total Time Spent:
 
+Track another Task? (Y/N)
+
+If Y: Return to Display Task Screen
+If N: Return to Main Menu
 
 
 
