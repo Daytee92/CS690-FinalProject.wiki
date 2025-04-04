@@ -58,7 +58,16 @@ User can set due dates for tasks, and the system sends reminders for tasks that 
 * [FR3: Flagging overdue tasks](https://github.com/Daytee92/CS690-FinalProject/issues/8)
 * [NFR: Notifications](https://github.com/Daytee92/CS690-FinalProject/issues/9)
 
-### UC3: Tracking time spent on tasks to measure productivity
+### UC3: Display and interact with existing tasks
+
+Actor: User
+
+User can view tasks to interact with existing tasks. 
+
+* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
+* [FR2: Manually complete tasks](https://github.com/Daytee92/CS690-FinalProject/issues/15)
+
+### UC4: Tracking time spent on tasks to measure productivity
 
 Actor: User
 
@@ -66,15 +75,6 @@ User can track the time spent on each task to evaluate productivity and adjust s
 
 * [FR1: Tracking task duration](https://github.com/Daytee92/CS690-FinalProject/issues/10)
 * [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
-
-### UC4: Display and interact with tasks
-
-Actor: User
-
-User can view tasks to interact with existing tasks. 
-
-* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
-* [FR2: Manually complete tasks]()
 
 ### Constraints
 * Use dotnet version 8 and produce a console project as the user interface.
