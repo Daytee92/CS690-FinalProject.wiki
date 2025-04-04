@@ -58,22 +58,24 @@ User can set due dates for tasks, and the system sends reminders for tasks that 
 * [FR3: Flagging overdue tasks](https://github.com/Daytee92/CS690-FinalProject/issues/8)
 * [NFR: Notifications](https://github.com/Daytee92/CS690-FinalProject/issues/9)
 
-### UC3: Display and interact with existing tasks
+### UC3: Interact with existing tasks and tracking time spent on tasks.
 
 Actor: User
 
-User can view tasks to interact with existing tasks. 
-
-* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
-* [FR2: Manually complete tasks](https://github.com/Daytee92/CS690-FinalProject/issues/15)
-
-### UC4: Tracking time spent on tasks to measure productivity
-
-Actor: User
-
-User can track the time spent on each task to evaluate productivity and adjust schedule accordingly.
+User can view tasks to interact with existing tasks. User can also track the time spent on each task 
 
 * [FR1: Tracking task duration](https://github.com/Daytee92/CS690-FinalProject/issues/10)
+* [FR2: Manually complete tasks](https://github.com/Daytee92/CS690-FinalProject/issues/15)
+* [FR3: Interacting with tasks](https://github.com/Daytee92/CS690-FinalProject/issues/14)
+
+
+### UC4: Generating reports on productivity
+
+Actor: User
+
+User can view reports on time spent on tasks to evaluate productivity and adjust schedule accordingly.
+
+* [FR1: Displaying time reports](https://github.com/Daytee92/CS690-FinalProject/issues/16)
 * [FR2: Generating time summary reports](https://github.com/Daytee92/CS690-FinalProject/issues/11)
 
 ### Constraints
