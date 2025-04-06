@@ -1,9 +1,9 @@
 This document explains how to use and run the application
 
 You are presented with 4 choices
-`Create New Task
- Display Tasks
- View Productivity Summary
+`Create New Task\
+ Display Tasks\
+ View Productivity Summary\
  Exit`
 
 You are required to choose 1 option.
