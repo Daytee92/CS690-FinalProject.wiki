@@ -5,7 +5,7 @@ This document is intended for a semi-technical person to be able to run and main
 * Go to the latest release:
   * https://github.com/Daytee92/CS690-FinalProject/releases/tag/v1.0.0
 * Download the executable called TaskManagementSystem.zip
-* Unzip it in your local
+* Unzip it in your local machine.
 
 
 ## Running the application
