@@ -8,6 +8,7 @@ You are presented with 4 choices
 `Exit`
 
 You are required to choose 1 option. Use your down arrow button to select your choice
+
 If you select option 1
 
 `Create Task Screen` appears
@@ -19,7 +20,6 @@ You must enter the following information
 `Enter Due Date (YYYY/MM/DD):` This must be in the correct format to proceed\
 `Enter Task Category (Personal/Work)`\
 `Do you want to set a reminder for this task? (Y/N):`
-
 If you choose to set a reminder, you are prompted to
 `Enter reminder date and time (MM/dd/yyyy HH:mm): ")` This must be in the correct format to proceed
 
