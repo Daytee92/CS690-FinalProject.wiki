@@ -17,11 +17,11 @@ You must enter the following information
 
 `Enter Task Name: `\
 `Enter Task Priority (High/Medium/Low):`\
-`Enter Due Date (YYYY/MM/DD):` **This must be in the correct format to proceed\**
+`Enter Due Date (YYYY/MM/DD):` **This must be in the correct format to proceed**\
 `Enter Task Category (Personal/Work)`\
 `Do you want to set a reminder for this task? (Y/N):`\
 If you choose to set a reminder, you are prompted to\
-`Enter reminder date and time (MM/dd/yyyy HH:mm): ")` **This must be in the correct format to proceed**
+`Enter reminder date and time (MM/dd/yyyy HH:mm): ")` **This must be in the correct format to proceed**\
 
 Task Created Successfully!
 
