@@ -8,67 +8,36 @@ You are required to choose 1 option. Use your down arrow button to select your c
 
 If you select option 1
 
-`Create Task Screen` appears
+`Create New Task Screen` appears
 
 You must enter the following information
 
   * <img width="478" alt="Screenshot 2025-04-05 at 11 20 32 PM" src="https://github.com/user-attachments/assets/84a9b98d-c0e2-44a8-8e15-d50ca425b621" />
 
+**You must enter the date and time in the correct format**
+
+After creating task you are returned to the main menu
+
+If you select option 2
+
+`All Tasks` screen appears
+
+You must either select a task number, or press enter to return to the main menu
+If you select a task you are directed to:
+
+* <img width="222" alt="Screenshot 2025-04-05 at 11 23 54 PM" src="https://github.com/user-attachments/assets/acd70158-7a74-4138-994e-407d23c8e401" />
+
+Here you can interact with tasks. This functionality will be added at a later date
+
+If you select option 3, you are directed to
+
+`Productivity Report Screen`
+
+This displays 
 
 
-Task Created Successfully!
+* <img width="278" alt="Screenshot 2025-04-05 at 11 26 23 PM" src="https://github.com/user-attachments/assets/09f1b0e7-b41a-4b35-a524-f699cd64dda7" />
 
-Return to Main Menu? (Y/N):
+More functionality to be added soon
 
-If N: Return to Create Task Screen
-
-Productivity Report Screen
-
-Total Tasks:
-
-Completed Tasks:
-
-Overdue Tasks:
-
-Time Tracked:
-
-Return to Main Menu? (Y/N):
-
-If N: Return to Productivity Report Screen
-
-Edit Task Screen
-
-Select Task to Edit
-
-Enter New Task Name (or press Enter to keep current):
-
-Enter New Priority (High/Medium/Low):
-
-Enter New Due Date (YYYY-MM-DD):
-
-Mark Complete(Y/N)
-
-Task Updated Successfully!
-
-Return to Main Menu? (Y/N):
-
-If N: Return to Edit Task Screen
-
-Start Task Screen
-
-Select a Task to Start Timer:
-
-Time Tracking:
-
-Time Spent: (Press Enter to Stop Timer at any time)
-Would you like to stop the timer now? (Y/N):
-
-Timer Stopped
-
-Total Time Spent:
-
-Track another Task? (Y/N)
-
-If Y: Return to Display Task Screen
-
-If N: Return to Main Menu
+If you select option 4, you immediately exit the application
