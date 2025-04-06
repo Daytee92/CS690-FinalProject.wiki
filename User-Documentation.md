@@ -5,7 +5,7 @@ You are presented with 4 choices
    `Create New Task`\
    `Display Tasks`\
    `View Productivity Summary`\
-   `Exit`
+   * `Exit`
 
 You are required to choose 1 option. Use your down arrow button to select your choice
 
