@@ -18,6 +18,7 @@ You must enter the following information
   * <img width="478" alt="Screenshot 2025-04-05 at 11 20 32 PM" src="https://github.com/user-attachments/assets/84a9b98d-c0e2-44a8-8e15-d50ca425b621" />
 
 **You must enter the date and time in the correct format**
+
 **You must enter information for all fields**
 
 After creating task you are returned to the main menu
