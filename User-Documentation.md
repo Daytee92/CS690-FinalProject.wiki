@@ -6,7 +6,7 @@ On the welcome screen, you are presented with 4 choices
 
 You are required to choose 1 option. Use your down arrow button to select your choice
 
-If you select option 1
+## If you select option 1
 
 `Create New Task Screen` appears
 
@@ -18,26 +18,26 @@ You must enter the following information
 
 After creating task you are returned to the main menu
 
-If you select option 2
+## If you select option 2
 
 `All Tasks` screen appears
 
 You must either select a task number, or press enter to return to the main menu
-If you select a task you are directed to:
+
+### If you select a task you are directed to:
 
 * <img width="222" alt="Screenshot 2025-04-05 at 11 23 54 PM" src="https://github.com/user-attachments/assets/acd70158-7a74-4138-994e-407d23c8e401" />
 
 Here you can interact with tasks. This functionality will be added at a later date
 
-If you select option 3, you are directed to
+## If you select option 3, you are directed to
 
 `Productivity Report Screen`
 
 This displays 
 
-
 * <img width="278" alt="Screenshot 2025-04-05 at 11 26 23 PM" src="https://github.com/user-attachments/assets/09f1b0e7-b41a-4b35-a524-f699cd64dda7" />
 
 More functionality to be added soon
 
-If you select option 4, you immediately exit the application
+## If you select option 4, you immediately exit the application
