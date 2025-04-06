@@ -1,5 +1,8 @@
 This document explains how to use and run the application
 
+## To run the application
+Follow the steps in the [deployment document]() to run it in your local.
+
 On the welcome screen, you are presented with 4 choices
 
   * <img width="231" alt="Screenshot 2025-04-05 at 10 51 21 PM" src="https://github.com/user-attachments/assets/d30b45e7-6550-45cb-99e7-f0ebea28637a" />
