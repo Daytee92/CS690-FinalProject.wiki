@@ -1,7 +1,7 @@
 This document explains how to use and run the application
 
 ## To run the application
-Follow the steps in the [deployment document]() to run it in your local.
+Follow the steps in the [deployment document](https://github.com/Daytee92/CS690-FinalProject/wiki/Deployment-Document) to run it on your local machine.
 
 On the welcome screen, you are presented with 4 choices
 
