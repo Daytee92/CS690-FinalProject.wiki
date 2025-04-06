@@ -21,7 +21,7 @@ You must enter the following information
 
 **You must enter information for all fields**
 
-After creating task you are returned to the main menu
+After creating task press enter to return to the main menu
 
 ## If you select option 2
 
