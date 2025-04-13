@@ -12,9 +12,9 @@ Run the following command to clone the repository in your local
 
 To test the application, do the following: 
 * Go into the solution folder
- * `cd TaskManagementSystem`
+  * `cd TaskManagementSystem`
 * Run the test command
- * `dotnet test` If you can see the tests passing, you successfully have the development environment.
+  * `dotnet test` If you can see the tests passing, you successfully have the development environment.
 
 ## Running
 
