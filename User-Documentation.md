@@ -3,7 +3,11 @@ This document explains how to use and run the application
 ## To run the application
 Follow the steps in the [deployment document](https://github.com/Daytee92/CS690-FinalProject/wiki/Deployment-Document) to run it on your local machine.
 
-On the welcome screen, you are presented with 4 choices
+Prior to the main menu, if you have reminders set up and you have a pending task, this appears on your screen
+
+* <img width="398" alt="Screenshot 2025-04-15 at 11 16 04 PM" src="https://github.com/user-attachments/assets/878a78c8-ea59-4dff-8f4d-1ffee6b5d8a2" />
+
+On the Main Menu screen, you are presented with 4 choices
 
   * <img width="231" alt="Screenshot 2025-04-05 at 10 51 21 PM" src="https://github.com/user-attachments/assets/d30b45e7-6550-45cb-99e7-f0ebea28637a" />
 
@@ -52,14 +56,14 @@ You are also given the option to either start another task or return to the main
 
 *** You cannot start a task that has been marked as complete. You will get an error and be redirected to the main menu ***
 
+* <img width="487" alt="Screenshot 2025-04-15 at 10 39 11 PM" src="https://github.com/user-attachments/assets/d9bfd78b-8d54-468d-8f4e-5548869b97d1" />
+
 ## If you select menu option 3, you are directed to
 
 `Productivity Report Screen`
 
 This displays 
 
-* <img width="278" alt="Screenshot 2025-04-05 at 11 26 23 PM" src="https://github.com/user-attachments/assets/09f1b0e7-b41a-4b35-a524-f699cd64dda7" />
-
-More functionality to be added soon
+*<img width="398" alt="Screenshot 2025-04-15 at 11 15 50 PM" src="https://github.com/user-attachments/assets/a49a3a9f-2996-4942-8a61-b72ace6582f7" />
 
 ## If you select option 4, you immediately exit the application
