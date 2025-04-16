@@ -33,7 +33,11 @@ You must either select a task number, or press enter to return to the main menu
 
 * <img width="222" alt="Screenshot 2025-04-05 at 11 23 54 PM" src="https://github.com/user-attachments/assets/acd70158-7a74-4138-994e-407d23c8e401" />
 
-Here you can interact with tasks. This functionality will be added at a later date
+Here you can interact with tasks. 
+
+* <img width="310" alt="Screenshot 2025-04-15 at 7 46 48 PM" src="https://github.com/user-attachments/assets/13fa961c-6ed9-4872-acfd-f172cadd1faf" />
+
+Scroll down through tasks and press enter to select a task.
 
 ## If you select option 3, you are directed to
 
