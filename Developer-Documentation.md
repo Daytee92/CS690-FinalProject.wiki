@@ -38,6 +38,5 @@ The repository is protected so you can not directly commit to the main branch. P
 
 * Inside the solution directory (TaskManagementSystem) run the command
   * dotnet publish
-  * If required, copy/paste `stops.txt` file to the publish folder noted in the output of the command
   * run the command `zip -r TaskManagementSystem.zip *` to create the zip file of the executables
 *Create a new release in GitHub with the appropriate version number and notes
