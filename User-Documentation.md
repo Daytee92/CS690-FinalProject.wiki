@@ -13,7 +13,7 @@ On the Main Menu screen, you are presented with 4 choices
 
 You are required to choose 1 option. Use your down arrow button and press enter to select your choice
 
-## If you select option 1
+## If you select menu option 1
 
 `Create New Task Screen` appears
 
@@ -39,16 +39,21 @@ Scroll down through tasks and press enter to select a task. After choosing a tas
 
 * <img width="314" alt="Screenshot 2025-04-15 at 7 50 06 PM" src="https://github.com/user-attachments/assets/75a4339e-659b-4bc5-b462-7c3b0f153508" />
 
+### Edit a task
+
 If you choose to edit a task, you can change the name, priority, due date of the task or choose to mark it complete. If you do not want to change a field, you can press the return key to skip that field 
 
 * <img width="617" alt="Screenshot 2025-04-15 at 7 52 37 PM" src="https://github.com/user-attachments/assets/007898aa-ad34-4d36-ba35-f553aeaf8a35" />
 
+### Delete a task 
+
 If you choose to delete a task, you are asked to confirm, and then the task is deleted if you choose to proceed. 
+
+## Start a task
 
 If you choose to start a task, you are asked to press enter to start a timer if you choose to start the task, and press enter to stop the timer. You are also asked if you completed the task. If you choose yes, the task is marked as complete. If you choose no, it is left as incomplete
 
 * <img width="621" alt="Screenshot 2025-04-15 at 7 56 54 PM" src="https://github.com/user-attachments/assets/e13ae37c-4b4c-4f44-b829-cba2a7fdd930" />
-
 
 You are also given the option to either start another task or return to the main menu. If you choose to start another task, you are taken back to the task list. If you choose no, you are returned to the main menu
 
