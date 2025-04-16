@@ -27,17 +27,28 @@ After creating task press enter to return to the main menu
 
 `All Tasks` screen appears
 
-You must either select a task number, or press enter to return to the main menu
-
-### If you select a task you are directed to:
-
-* <img width="222" alt="Screenshot 2025-04-05 at 11 23 54 PM" src="https://github.com/user-attachments/assets/acd70158-7a74-4138-994e-407d23c8e401" />
-
 Here you can interact with tasks. 
 
 * <img width="310" alt="Screenshot 2025-04-15 at 7 46 48 PM" src="https://github.com/user-attachments/assets/13fa961c-6ed9-4872-acfd-f172cadd1faf" />
 
-Scroll down through tasks and press enter to select a task.
+Scroll down through tasks and press enter to select a task. After choosing a task, you are presented with 4 options:
+
+* <img width="314" alt="Screenshot 2025-04-15 at 7 50 06 PM" src="https://github.com/user-attachments/assets/75a4339e-659b-4bc5-b462-7c3b0f153508" />
+
+If you choose to edit a task, you can change the name, priority, due date of the task or choose to mark it complete. If you do not want to change a field, you can press the return key to skip that field 
+
+* <img width="617" alt="Screenshot 2025-04-15 at 7 52 37 PM" src="https://github.com/user-attachments/assets/007898aa-ad34-4d36-ba35-f553aeaf8a35" />
+
+If you choose to delete a task, you are asked to confirm, and then the task is deleted if you choose to proceed. 
+
+If you choose to start a task, you are asked to press enter to start a timer if you choose to start the task, and press enter to stop the timer. You are also asked if you completed the task. If you choose yes, the task is marked as complete. If you choose no, it is left as incomplete
+
+* <img width="621" alt="Screenshot 2025-04-15 at 7 56 54 PM" src="https://github.com/user-attachments/assets/e13ae37c-4b4c-4f44-b829-cba2a7fdd930" />
+
+
+
+You are also given the option to either start another task or return to the main menu. If you choose to start another task, you are taken back to the task list. If you choose no, you are returned to the main menu
+
 
 ## If you select option 3, you are directed to
 
