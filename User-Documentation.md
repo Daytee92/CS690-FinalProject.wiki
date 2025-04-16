@@ -49,7 +49,7 @@ If you choose to edit a task, you can change the name, priority, due date of the
 
 If you choose to delete a task, you are asked to confirm, and then the task is deleted if you choose to proceed. 
 
-## Start a task
+### Start a task
 
 If you choose to start a task, you are asked to press enter to start a timer if you choose to start the task, and press enter to stop the timer. You are also asked if you completed the task. If you choose yes, the task is marked as complete. If you choose no, it is left as incomplete
 
@@ -59,7 +59,7 @@ You are also given the option to either start another task or return to the main
 
 * <img width="621" alt="Screenshot 2025-04-15 at 9 31 07 PM" src="https://github.com/user-attachments/assets/d8df78fb-3895-4b11-adaa-f93958bb41bb" />
 
-*** You cannot start a task that has been marked as complete. You will get an error and be redirected to the main menu ***
+**You cannot start a task that has been marked as complete. You will get an error and be redirected to the main menu**
 
 * <img width="487" alt="Screenshot 2025-04-15 at 10 39 11 PM" src="https://github.com/user-attachments/assets/d9bfd78b-8d54-468d-8f4e-5548869b97d1" />
 
