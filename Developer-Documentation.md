@@ -39,4 +39,5 @@ The repository is protected so you can not directly commit to the main branch. P
 * Inside the solution directory (TaskManagementSystem) run the command
   * dotnet publish
   * run the command `zip -r TaskManagementSystem.zip *` to create the zip file of the executables
+
 *Create a new release in GitHub with the appropriate version number and notes
